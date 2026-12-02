@@ -6,8 +6,6 @@ l-Augmented Generation (RAG), Model Context Protocol (MCP) tool integrations, as
 ers, JWT/API-key authentication, and an administrative analytics console—engineered to run cleanly 
 on zero-cost cloud tiers.
 
-> Generated with [Full-Stack AI Agent Template](https://github.com/vstorm-co/full-stack-ai-agent-template).
-
 ---
 
 ## Stack
